@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+*.spec
+state/
+output/
+output_current_check/
+debug_eval/
+piccut_settings.json
+
