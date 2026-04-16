@@ -1,3 +1,5 @@
+[[English](README.md) | [简体中文](README.zh-CN.md)]
+
 # Piccut
 
 Piccut is a desktop sprite-sheet and image slicing tool for game-art workflows.
