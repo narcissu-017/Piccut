@@ -1,3 +1,5 @@
+[[English](README.md) | [简体中文](README.zh-CN.md)]
+
 # Piccut
 
 Piccut 是一个面向游戏素材处理场景的桌面图片切割工具。
